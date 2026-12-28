@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 262｜Film Afterimage: saves the subject of a photo as one muted fragment of an old film still or digital archive — a small, recognisable but reduced form with slight pixelation, limited information and soft compression, optionally inside a film frame, low-res frame or faint archive border, hanging quietly in extreme white space, in a low-saturation cinematic palette of fog grey, old white, grey-blue, grey-green, soft warm yellow and muted red with one faint warm light as the emotional focus, plus small subtitle-like or archive-mark text. Not a pixel-art game look or commercial retro filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-262 or asks for cinematic film-still, faded memory or film-frame minimal poster design from a photo.",
-  "short_description": "胶片残影：把照片主体收成一帧低饱和的电影残影，安静地悬在留白里",
+  "short_description": "齿孔单格照·胶片框景·试片室样片：把照片主体收成一帧低饱和的电影残影，安静地悬在留白里",
   "zh-CN": {
-    "name": "胶片残影",
+    "name": "齿孔单格照·胶片框景·试片室样片",
+    "old_name": "胶片残影",
+    "open": "整张画面是粗粝的纸面，布满细白划痕。右边嵌着带齿孔的底片，画面微微发糊，左边排着大小字。",
+    "points": [
+      {
+        "title": "影厅自己进了胶片",
+        "text": "电影院那张，白边台阶从红座椅间往上爬，本来是放电影的厅堂。框边一印上齿孔和帧号36，影厅就换了身份，成了底片里的戏。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "签名压出了胶片框",
+        "text": "绿公用电话那张，左边字和右边胶片框站得笔直。手写的「Still Here」却歪着跨出框角。这一点出格破了工整架子，像洗完片随手签的。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "照片变糊了，怎么反而有电影感？清楚只交代眼前，变糊才有时间差。提示词里把主体缩进「胶片框景」，也就是底片单格。框内加颗粒划痕，框外留底色排字。",
+    "trick_prompt": "胶片单帧构图，主体缩进带齿孔和帧号的方框，轻微失焦加颗粒划痕，低饱和留一处暖光；框外大片磨损底色，左侧排字。",
+    "when": "暗光里带亮灯的照片：雨夜街灯、霓虹招牌或散场的影厅。",
     "tagline": "把照片主体收成一帧低饱和的旧电影残影，安静地悬在大片留白里。",
     "look": "主体被删减到只剩最值得记住的形体和关系，一眼还认得出，但明显被概括、缺了一些，像一帧截留下来的旧电影画面或数字档案残片。它带一点轻微像素化和模糊压缩感，可以放在胶片框、低清画框或一道微弱的档案边界里。颜色从照片取，压成雾灰、旧白、灰蓝、灰绿、柔暖黄和低饱和红，只留一处微弱的暖光作情绪焦点。主体很小，可偏心、贴边或被裁切，悬在大片空白里。文字很小，像电影字幕、档案编号或一句私人注释。",
     "traits": ["胶片残影", "电影帧", "轻微像素", "低饱和", "小主体留白", "一处暖光"],
