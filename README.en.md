@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 262｜Film Afterimage
+# XXD Panel 262｜Sprocketed Frame · Film-Frame Layout · Screening-Room Still
 
 **Saves the subject of your photo as one muted frame from an old film, hanging quietly in wide white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The whole image has a rough paper surface, covered in fine white scratches. On the right sits a film frame with sprocket holes; its image is slightly blurred, while type in different sizes lines the left side.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="The cinema slips into the film"><br><strong>The cinema slips into the film</strong><br>In the cinema image, white-edged steps climb between red seats in a room made for showing films. Once sprocket holes and frame number 36 are printed along the edge, the cinema takes on a new role: it becomes the subject of the frame.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A signature breaks the frame"><br><strong>A signature breaks the frame</strong><br>In the green payphone image, the type on the left and the film frame on the right stand neatly upright. But the handwritten “Still Here” tilts across the corner and out of the frame. That small break in the alignment unsettles the tidy layout, like a note signed on a developed print.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How does a blurred photograph end up feeling more cinematic? Sharpness tells you what is in front of you; blur creates a gap in time. In the prompt, tuck the subject into a “film-frame composition”, meaning a single film frame. Add grain and scratches inside the frame, and leave the background colour and type outside it.
+
+Copy this line:
+
+> Single film-frame composition, subject tucked inside a rectangular frame with sprocket holes and a frame number, slightly out of focus with grain and scratches, muted colours with one patch of warm light; broad worn background colour outside the frame, type arranged on the left.
+
+**When to use it:** Photographs of lights in dim surroundings: a streetlamp on a rainy night, a neon sign, or a cinema after the audience has left.
+
+**Formerly:** Film Afterimage<br>**Keywords:** Film afterimage · Film frame · Slight pixelation · Low saturation · Small subject, white space · One warm light
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 262 prompt.
 
-- **What it looks like:** The subject is cut down to the forms and relationships most worth remembering, still recognisable at a glance but clearly simplified and partly missing, like a frame kept from an old film or a fragment of a digital archive. It carries slight pixelation and soft compression blur, and may sit inside a film frame, a low-resolution frame or a faint archive border. Colours from the photo are pressed into fog grey, old white, grey-blue, grey-green, soft warm yellow and muted red, with a single faint warm light kept as the emotional focus. The subject is small, off-centre, against the edge or cropped, hanging in a wide empty field. Text is tiny, like a film subtitle, an archive number or a private note.
-- **Keywords:** Film afterimage · Film frame · Slight pixelation · Low saturation · Small subject, white space · One warm light
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 262｜Film Afterimage: saves the subject of a photo as one muted fragment of an old film still or digital archive — a small, recognisable but reduced form with slight pixelation, limited information and soft compression, optionally inside a film frame, low-res frame or faint archive border, hanging quietly in extreme white space, in a low-saturation cinematic palette of fog grey, old white, grey-blue, grey-green, soft warm yellow and muted red with one faint warm light as the emotional focus, plus small subtitle-like or archive-mark text. Not a pixel-art game look or commercial retro filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-262 or asks for cinematic film-still, faded memory or film-frame minimal poster design from a photo.",
+  "skill_description": "XXD Panel 262｜Sprocketed Frame · Film-Frame Layout · Screening-Room Still: saves the subject of a photo as one muted fragment of an old film still or digital archive — a small, recognisable but reduced form with slight pixelation, limited information and soft compression, optionally inside a film frame, low-res frame or faint archive border, hanging quietly in extreme white space, in a low-saturation cinematic palette of fog grey, old white, grey-blue, grey-green, soft warm yellow and muted red with one faint warm light as the emotional focus, plus small subtitle-like or archive-mark text. Not a pixel-art game look or commercial retro filter. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-262 or asks for cinematic film-still, faded memory or film-frame minimal poster design from a photo. Formerly Film Afterimage.",
   "short_description": "齿孔单格照·胶片框景·试片室样片：把照片主体收成一帧低饱和的电影残影，安静地悬在留白里",
   "zh-CN": {
     "name": "齿孔单格照·胶片框景·试片室样片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Film Afterimage",
+    "name": "Sprocketed Frame · Film-Frame Layout · Screening-Room Still",
+    "old_name": "Film Afterimage",
+    "open": "The whole image has a rough paper surface, covered in fine white scratches. On the right sits a film frame with sprocket holes; its image is slightly blurred, while type in different sizes lines the left side.",
+    "points": [
+      {
+        "title": "The cinema slips into the film",
+        "text": "In the cinema image, white-edged steps climb between red seats in a room made for showing films. Once sprocket holes and frame number 36 are printed along the edge, the cinema takes on a new role: it becomes the subject of the frame.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "A signature breaks the frame",
+        "text": "In the green payphone image, the type on the left and the film frame on the right stand neatly upright. But the handwritten “Still Here” tilts across the corner and out of the frame. That small break in the alignment unsettles the tidy layout, like a note signed on a developed print.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "How does a blurred photograph end up feeling more cinematic? Sharpness tells you what is in front of you; blur creates a gap in time. In the prompt, tuck the subject into a “film-frame composition”, meaning a single film frame. Add grain and scratches inside the frame, and leave the background colour and type outside it.",
+    "trick_prompt": "Single film-frame composition, subject tucked inside a rectangular frame with sprocket holes and a frame number, slightly out of focus with grain and scratches, muted colours with one patch of warm light; broad worn background colour outside the frame, type arranged on the left.",
+    "when": "Photographs of lights in dim surroundings: a streetlamp on a rainy night, a neon sign, or a cinema after the audience has left.",
     "tagline": "Saves the subject of your photo as one muted frame from an old film, hanging quietly in wide white space.",
     "look": "The subject is cut down to the forms and relationships most worth remembering, still recognisable at a glance but clearly simplified and partly missing, like a frame kept from an old film or a fragment of a digital archive. It carries slight pixelation and soft compression blur, and may sit inside a film frame, a low-resolution frame or a faint archive border. Colours from the photo are pressed into fog grey, old white, grey-blue, grey-green, soft warm yellow and muted red, with a single faint warm light kept as the emotional focus. The subject is small, off-centre, against the edge or cropped, hanging in a wide empty field. Text is tiny, like a film subtitle, an archive number or a private note.",
     "traits": ["Film afterimage", "Film frame", "Slight pixelation", "Low saturation", "Small subject, white space", "One warm light"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "フィルムの残像",
-    "tagline": "写真の主役を、彩度を抑えた古い映画の一コマの残像にして、広い余白に静かに浮かべます。",
+    "name": "パーフォレーション付き1コマ・フィルム枠・試写室サンプル",
+    "old_name": "フィルムの残像",
+    "open": "画面全体はざらついた紙のようで、細い白い傷が入っています。右側にはパーフォレーション付きのフィルムが1コマはめ込まれ、少しかすんだ画面になっています。左側には大小の文字が並んでいます。",
+    "points": [
+      {
+        "title": "映画館がフィルムの中へ",
+        "text": "映画館の絵では、白い縁取りの階段が赤い座席の間を上へ伸びています。映画を上映するためのホールですが、枠の脇にパーフォレーションとコマ番号の「36」が印刷されると、フィルムの中のひとコマになります。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "サインがフィルム枠をはみ出す",
+        "text": "緑色の公衆電話の絵では、左の文字と右のフィルム枠がまっすぐ並んでいます。手書きの「Still Here」だけが斜めに枠の角をまたいでいます。このはみ出しが整った構図を崩し、現像したフィルムにあとからさっとサインしたように見せています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "写真をぼかすと、どうして映画のように見えるのでしょう。くっきりした画面は今この瞬間を伝え、ぼかしは時間のずれを感じさせます。プロンプトでは、主役を「フィルム枠」の中、つまりフィルムの1コマに収めます。枠の中には粒子感と傷を加え、枠の外には地の色を残して文字を配置します。",
+    "trick_prompt": "フィルムの1コマのような構図。主役をパーフォレーションとコマ番号のある四角いフィルム枠の中に収める。わずかにピントを外し、粒子感と傷を加える。低彩度にして、暖色の光を1か所だけ残す。枠の外には広く、擦れた質感の地色を残し、左側に文字を配置する。",
+    "when": "暗がりの中に明かりが写る写真に。雨の夜の街灯やネオンサイン、上映後の映画館などです。",
+    "tagline": "写真の主役を低彩度の古い映画の残像のような一コマにして、広い余白に静かに浮かべます。",
     "look": "主役はいちばん覚えておきたい形と関係だけに削られ、一目でわかるものの、はっきりと簡略化され一部が欠けていて、古い映画から切り取った一コマやデジタルアーカイブの断片のように見えます。わずかなピクセル化とやわらかな圧縮のぼけがあり、フィルムの枠や低解像度の枠、かすかなアーカイブの境界線の中に収めることもできます。写真の色は霧のようなグレー、古びた白、灰青、灰緑、やわらかな暖かい黄色、くすんだ赤に抑え、かすかな暖かい光を一か所だけ気持ちの焦点として残します。主役は小さく、中心からずれても、端に寄っても、切れてもよく、広い空白の中に浮かびます。文字はごく小さく、映画の字幕、アーカイブの番号、個人的な一言のようです。",
-    "traits": ["フィルムの残像", "映画のコマ", "わずかなピクセル", "低彩度", "小さな主役と余白", "一つの暖かい光"],
+    "traits": ["フィルムの残像", "映画の一コマ", "わずかなピクセル感", "低彩度", "小さな主役と余白", "暖色の光を1か所"],
     "good": [
       "映画のような静かな瞬間：窓辺の人影、雨の夜の街灯、遠ざかる車",
       "懐かしさや距離を感じるもの：古い家、空いた椅子、駅のホーム、海辺の後ろ姿",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "필름 잔상",
-    "tagline": "사진 속 주인공을 채도 낮은 옛 영화 한 컷의 잔상으로 남겨, 넓은 여백에 조용히 띄웁니다.",
+    "name": "톱니 구멍 한 컷 · 필름 프레이밍 · 시사실 샘플 필름",
+    "old_name": "필름 잔상",
+    "open": "화면 전체가 거친 종이 결로 덮여 있고, 얇고 흰 긁힘 자국이 가득해요. 오른쪽에는 톱니 구멍이 난 필름 프레임이 들어가 있고, 안쪽 이미지는 살짝 흐릿해요. 왼쪽에는 크고 작은 글자가 놓여 있어요.",
+    "points": [
+      {
+        "title": "영화관이 필름 속으로",
+        "text": "영화관 그림에서는 흰 테두리를 두른 계단이 붉은 좌석 사이로 올라가요. 원래 영화를 상영하던 극장 안이지요. 프레임 가장자리에 톱니 구멍과 프레임 번호 36이 찍히자, 영화관은 필름 속 한 장면으로 바뀌어요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "필름 프레임을 넘은 서명",
+        "text": "초록 공중전화 그림에서는 왼쪽 글자와 오른쪽 필름 프레임이 반듯하게 놓여 있어요. 손글씨 'Still Here'만 비스듬히 프레임 모서리를 넘어가요. 이 작은 어긋남이 반듯한 구도를 깨고, 현상을 마친 뒤 툭 남긴 서명처럼 보여요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "사진이 흐려졌는데 왜 오히려 영화 같은 느낌이 날까요? 선명함은 눈앞의 것만 전하고, 흐릿함은 시간의 흐름을 느끼게 해요. 프롬프트에서 주인공을 '필름 프레이밍', 즉 필름 한 칸 안에 넣어요. 필름 한 칸 안에는 입자감 있는 긁힘 자국을 더하고, 프레임 밖에는 바탕색을 남겨 글자를 배치해요.",
+    "trick_prompt": "필름 프레이밍 구도, 주인공을 톱니 구멍과 프레임 번호가 있는 네모 프레임 안으로 넣기, 살짝 초점이 나간 느낌과 입자감 있는 긁힘 자국, 저채도로 두고 따뜻한 빛을 한 군데 남기기, 프레임 밖은 넓은 낡은 바탕색으로 두고 왼쪽에 글자 배치",
+    "when": "어두운 분위기에 밝은 불빛이 담긴 사진에 잘 어울려요. 비 오는 밤의 가로등, 네온 간판, 또는 상영이 끝난 영화관처럼요.",
+    "tagline": "사진 속 주인공을 저채도의 오래된 영화 잔상처럼 한 프레임에 담아, 넓은 여백에 조용히 띄워요.",
     "look": "주인공은 가장 기억할 만한 형태와 관계만 남기고 깎여, 한눈에 알아보이지만 분명히 단순해지고 일부가 비어 있어 옛 영화에서 잘라 낸 한 컷이나 디지털 기록의 조각처럼 보입니다. 약간의 픽셀화와 부드러운 압축 흐림이 있고, 필름 테두리나 저해상도 프레임, 희미한 기록물 경계 안에 넣을 수도 있습니다. 사진의 색은 안개 같은 회색, 바랜 흰색, 회청색, 회녹색, 부드러운 따뜻한 노랑, 채도 낮은 빨강으로 눌러 담고, 희미한 따뜻한 빛 한 곳만 감정의 초점으로 남깁니다. 주인공은 작게, 중심에서 벗어나거나 가장자리에 붙거나 잘린 채 넓은 빈 공간에 떠 있습니다. 글씨는 아주 작게, 영화 자막이나 기록 번호, 개인적인 한마디처럼 들어갑니다.",
-    "traits": ["필름 잔상", "영화 프레임", "약간의 픽셀", "낮은 채도", "작은 주인공과 여백", "한 줄기 따뜻한 빛"],
+    "traits": ["필름 잔상", "영화 프레임", "살짝 픽셀화", "저채도", "작은 주인공과 여백", "한 군데의 따뜻한 빛"],
     "good": [
       "영화 같은 조용한 순간: 창가의 인영, 비 오는 밤의 가로등, 멀어지는 차",
       "그리움이나 거리감이 있는 대상: 오래된 집, 빈 의자, 승강장, 바닷가의 뒷모습",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "أثر الفيلم",
-    "tagline": "يحفظ عنصر صورتك لقطةً باهتة من فيلم قديم، تطفو بهدوء في فراغ أبيض واسع.",
+    "name": "إطار مثقّب · تأطير بشريط الفيلم · عيّنة من غرفة عرض الأفلام",
+    "old_name": "أثر الفيلم",
+    "open": "يمتدّ نسيج ورقي خشن على الصورة كلها، وتغطيه خدوش بيضاء دقيقة. على اليمين إطار فيلم مثقّب، صورته ضبابية قليلاً؛ وعلى اليسار كلمات بأحجام مختلفة.",
+    "points": [
+      {
+        "title": "قاعة السينما تصبح مشهداً على شريط الفيلم",
+        "text": "في صورة قاعة السينما، تصعد درجات بيضاء الحواف بين المقاعد الحمراء؛ والمكان في الأصل قاعة لعرض الأفلام. وحين تظهر ثقوب الفيلم ورقم الإطار 36 على الحافة، تتحول القاعة إلى مشهد داخل لقطة من شريط الفيلم.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "التوقيع يتجاوز إطار الفيلم",
+        "text": "في صورة الهاتف العمومي الأخضر، تصطف الكلمات على اليسار وإطار الفيلم على اليمين باستقامة. لكن عبارة «Still Here» المكتوبة بخط اليد تميل وتتجاوز زاوية الإطار. هذه اللمسة تكسر انتظام التصميم، كأنها توقيع عابر بعد تحميض الفيلم.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "الصورة صارت ضبابية؛ فلماذا تبدو سينمائية أكثر؟ الصورة الواضحة لا تعرض إلا ما هو أمام العين، أما الضبابية فتمنحها إحساساً بفارق زمني. في الموجّه، اجعل العنصر الرئيسي أصغر داخل «إطار الفيلم»، أي داخل لقطة واحدة من شريط الفيلم. أضف حبيبات وخدوشاً داخل الإطار، واترك لون الخلفية والكلمات خارجه.",
+    "trick_prompt": "تكوين بإطار واحد من شريط الفيلم، العنصر الرئيسي داخل إطار الفيلم المستطيل المثقّب مع رقم الإطار، تركيز غير حاد قليلاً مع حبيبات وخدوش، ألوان منخفضة التشبع مع بقعة واحدة من ضوء دافئ؛ مساحة واسعة من خلفية مهترئة خارج الإطار، وكلمات مصطفة على اليسار.",
+    "when": "صور بإضاءة خافتة وأضواء ساطعة: مصابيح شارع في ليلة ممطرة، لافتات نيون، أو قاعة سينما بعد انتهاء العرض.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى أثر باهت لإطار من فيلم قديم، بألوان منخفضة التشبع، معلّقاً بهدوء وسط مساحة واسعة من الفراغ.",
     "look": "يُختصر العنصر إلى ما يستحق التذكّر من أشكال وعلاقات، فيبقى معروفاً من النظرة الأولى لكنه مبسّط بوضوح وناقص في بعض أجزائه، كلقطة محفوظة من فيلم قديم أو شظية من أرشيف رقمي. فيه شيء من التبكسل وضبابية الضغط الناعمة، وقد يوضع داخل إطار فيلم أو إطار منخفض الدقة أو حدّ أرشيفي باهت. تُضغط ألوان الصورة إلى رمادي ضبابي وأبيض قديم وأزرق رمادي وأخضر رمادي وأصفر دافئ ناعم وأحمر خافت، مع ضوء دافئ خافت واحد يبقى محوراً للشعور. العنصر صغير، بعيد عن المركز أو ملاصق للحافة أو مقتطع، يطفو في فضاء خالٍ واسع. النص صغير جداً، كترجمة فيلم أو رقم أرشيفي أو ملاحظة شخصية.",
-    "traits": ["أثر الفيلم", "لقطة سينمائية", "تبكسل خفيف", "تشبع منخفض", "عنصر صغير وفراغ", "ضوء دافئ واحد"],
+    "traits": ["أثر فيلم", "إطار سينمائي", "بكسلة خفيفة", "تشبع منخفض", "عنصر صغير ومساحة فارغة", "بقعة ضوء دافئة واحدة"],
     "good": [
       "لحظات سينمائية هادئة: ظلّ شخص قرب نافذة، مصباح شارع في ليلة ممطرة، سيارة تبتعد",
       "عناصر فيها حنين أو مسافة: بيت قديم، كرسي فارغ، رصيف محطة، شخص من الخلف عند البحر",
